@@ -254,7 +254,7 @@ mass.confidence.intervals.estuary <- mass.groupwise.estuary %>%
   mutate(total.mean = Mean * 0.01 * Grid^2 * n /1000,
          mass.lower =  Bca.lower * 0.01 * Grid^2 * n / 1000,
          mass.upper = Bca.upper * 0.01 * Grid^2 * n / 1000,
-         total.boot.mean = Mean * 0.01 * Grid^2 * n / 1000,
+         total.boot.mean = Boot.mean * 0.01 * Grid^2 * n / 1000,
          year.class = case_match(year.class,
                              "Y0Weight" ~ "Year 0",
                              "Y1Weight" ~ "Year 1",
